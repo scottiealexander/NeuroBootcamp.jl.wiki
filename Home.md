@@ -1,4 +1,4 @@
-# Setup for Neuroboot camp computation and coding session
+# Setup for Neuro-bootcamp computation and coding session
 
 ## 1. Install Julia
 
