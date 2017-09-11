@@ -22,3 +22,10 @@ For this session we will be using the Julia programming language (instead of Mat
     * What you see should look something like this:
 
 ## 3. Test install
+* To test the install please copy and paste the following code onto the command line and press [ENTER]:
+    ```julia
+    using PyPlot
+    x = linspace(0.0, 4.0*pi, 100)
+    plot(x, sin.(x))
+    ```
+* You should see a nice plot of 2 cycles of a sine wave that looks something like this:
