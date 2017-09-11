@@ -1,1 +1,16 @@
-Welcome to the neuro-bootcamp wiki!
+# Setup for Neuroboot camp computation and coding session
+
+## 1. Install Julia
+
+For this session we will be using the Julia programming language (instead of Matlab) as it is free, much easier to install, and uses a syntax that is very similar to Matlab. 
+
+1. Download and install Julia from one of the link below:
+
+    * [Windows](https://julialang-s3.julialang.org/bin/winnt/x64/0.6/julia-0.6.0-win64.exe)
+    * [Mac OSX](https://julialang-s3.julialang.org/bin/osx/x64/0.6/julia-0.6.0-osx10.7+.dmg)
+
+
+## 2. Install software package for our session
+
+1. Launch Julia
+    * You should see something like the following:
