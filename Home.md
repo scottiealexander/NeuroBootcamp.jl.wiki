@@ -17,7 +17,7 @@ For this session we will be using the Julia programming language (instead of Mat
 
 2. Copy and paste the following code into the command line and press [ENTER]:
     ```julia
-    Pkg.clone("https://github.com/scottiealexander/neuro-bootcamp.jl.git")
+    Pkg.clone("https://github.com/scottiealexander/NeuroBootcamp.jl.git")
     ```
     * What you see should look something like this:
 
