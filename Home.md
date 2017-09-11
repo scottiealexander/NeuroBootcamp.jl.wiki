@@ -14,18 +14,20 @@ For this session we will be using the Julia programming language (instead of Mat
 
 1. Launch Julia
     * You should see something like the following:
-
+    ![Launch Julia](https://github.com/scottiealexander/NeuroBootcamp.jl/blob/master/img/launch.png)
 2. Copy and paste the following code into the command line and press [ENTER]:
     ```julia
     Pkg.clone("https://github.com/scottiealexander/NeuroBootcamp.jl.git")
     ```
+    * **NOTE** on Windows systems you make have to *right-click* and select paste within the command window
     * What you see should look something like this:
+        ![Launch Julia](https://github.com/scottiealexander/NeuroBootcamp.jl/blob/master/img/clone.png)
 
-3. Finish the install by copy and pasting the following command, again followed by [ENTER]:
+3. Finish the install by copy and pasting the following command followed by [ENTER]:
     ```julia
     using PyPloy
     ```
-    * Do not be surprised if this step takes a few minutes
+    * Don't be surprised if this step takes a while (luckily all the installing only happens the first time)
 
 ## 3. Test install
 * To test the install please copy and paste the following code onto the command line and press [ENTER]:
@@ -34,3 +36,4 @@ For this session we will be using the Julia programming language (instead of Mat
     plot(x, sin.(x))
     ```
 * You should see a nice plot of 2 cycles of a sine wave that looks something like this:
+![Launch Julia](https://github.com/scottiealexander/NeuroBootcamp.jl/blob/master/img/test.png)
