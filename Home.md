@@ -14,3 +14,11 @@ For this session we will be using the Julia programming language (instead of Mat
 
 1. Launch Julia
     * You should see something like the following:
+
+2. Copy and paste the following code into the command line and press [ENTER]:
+    ```julia
+    Pkg.clone("https://github.com/scottiealexander/neuro-bootcamp.git")
+    ```
+    * What you see should look something like this:
+
+## 3. Test install
