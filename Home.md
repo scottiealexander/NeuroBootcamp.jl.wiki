@@ -2,7 +2,7 @@
 
 ## 1. Install Julia
 
-For this session we will be using the Julia programming language (instead of Matlab) as it is free, much easier to install, and uses a syntax that is very similar to Matlab. 
+For this session we will be using the Julia programming language (instead of Matlab) as it is free, much easier to install, and uses a syntax that is very similar to Matlab. Note however, that though it is easier to install than Matlab, it is still a bit of a process so please be patient.
 
 1. Download and install Julia from one of the link below:
 
@@ -25,6 +25,7 @@ For this session we will be using the Julia programming language (instead of Mat
     ```julia
     using PyPloy
     ```
+    * Do not be surprised if this step takes a few minutes
 
 ## 3. Test install
 * To test the install please copy and paste the following code onto the command line and press [ENTER]:
