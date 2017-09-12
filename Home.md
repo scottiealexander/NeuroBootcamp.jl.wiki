@@ -25,7 +25,7 @@ For this session we will be using the Julia programming language (instead of Mat
 
 3. Finish the install by copy and pasting the following command followed by [ENTER]:
     ```julia
-    using PyPloy
+    using PyPlot
     ```
     * Don't be surprised if this step takes a while (luckily all the installing only happens the first time)
 
