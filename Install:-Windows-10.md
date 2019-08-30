@@ -40,7 +40,7 @@ if isfile(ENV["PYTHON"])
     using Pkg
     Pkg.build("PyCall")
     Pkg.build("PyPlot")
-    Pkg.build("RoboPuzzle")
+    Pkg.build("NeuroBootcamp")
 else
     error("Failed to locate PYTHON")
 end
