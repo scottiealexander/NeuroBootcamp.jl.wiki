@@ -12,7 +12,7 @@ cd ~/AppData/Local/Programs/Python/Python37
 ```
 4. Exit PowerShell
 
-### 2. Install Julia and RoboPuzzle
+### 2. Install Julia and NeuroBootcamp
 1. Install Julia 1.2 [[LINK]](https://julialang-s3.julialang.org/bin/winnt/x64/1.2/julia-1.2.0-win64.exe)
 
 2. Launch Julia (hint: type **julia** into the Windows/Cortana search bar to find the application launcher)
